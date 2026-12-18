@@ -25,7 +25,7 @@
  ===========================================================================*/
 
 #define QOS_LOG_TAG                    LOG_TAG
-
+#include "unirtos_app_init_registry.h"
 #define UNIR_PING_DEMO_TASK_STACK_SIZE 4096
 
 // PING server address
